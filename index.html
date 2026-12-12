@@ -108,12 +108,12 @@
     <section class="card" id="pl" lang="pl">
       <h2>Polityka prywatności</h2>
       <div class="meta">
-        <span>Wersja 1.0</span>
-        <span>11 grudnia 2026</span>
-        <span>DocuLabPro 1.0.0 (Microsoft Store, MSIX/APPX)</span>
+        <span>Wersja 1.1</span>
+        <span>12 grudnia 2026</span>
+        <span>DocuLabPro 1.1.0 (Microsoft Store, MSIX/APPX)</span>
       </div>
 
-      <p class="lede">DocuLabPro nie zbiera żadnych danych. Pliki PDF są przetwarzane wyłącznie na Twoim komputerze. Aplikacja nie łączy się z internetem, nie ma kont użytkowników, reklam ani statystyk.</p>
+      <p class="lede">DocuLabPro nie zbiera i nie wysyła żadnych danych. Pliki PDF są przetwarzane wyłącznie na Twoim komputerze. Aplikacja nie łączy się z internetem, nie ma kont użytkowników, reklam ani statystyk. Aby nie zgubić niezapisanej pracy, aplikacja zapisuje lokalnie adnotacje do dokumentu — sposobowi działania tego zapisu poświęcona jest osobna sekcja.</p>
 
       <h3>Jakie dane są przetwarzane</h3>
       <ul>
@@ -134,14 +134,22 @@
       <h3>Połączenia sieciowe</h3>
       <p>Aplikacja nie nawiązuje połączeń wychodzących. Do wyświetlania interfejsu uruchamia lokalny serwer HTTP wyłącznie na adresie <code>127.0.0.1</code> (pętla lokalna, ten sam komputer). Serwer nie jest dostępny z sieci i działa tylko podczas pracy aplikacji.</p>
 
-      <h3>Pliki tymczasowe</h3>
-      <p>Aplikacja nie tworzy trwałych plików tymczasowych z Twoimi dokumentami. Po zamknięciu aplikacji przetworzone strony i rozpoznany tekst znikają z pamięci. Jeśli chcesz zachować efekt pracy, użyj opcji Eksportuj PDF lub Zapisz jako.</p>
+      <h3>Autozapis adnotacji (dane lokalne)</h3>
+      <p>Gdy naniesiesz na dokument adnotacje, aplikacja zapisuje je w lokalnej bazie danych na Twoim komputerze, powiązanej z lokalnym adresem aplikacji (<code>127.0.0.1</code>) i z jej profilem na tym urządzeniu. Ten zapis służy wyłącznie temu, żeby po zamknięciu okna wrócić do niezapisanej pracy.</p>
+      <ul>
+        <li>Zapisywana jest warstwa adnotacji: rysunki, zaznaczenia, wpisany tekst, wklejone obrazki, obrót stron, kolejność stron i dodane puste strony, a także numer ostatnio oglądanej strony.</li>
+        <li>Do rozpoznania tego samego pliku zapisywane są: nazwa pliku, jego rozmiar, data zapisu i skrót (SHA-256) pierwszych 256 KB pliku. Sam plik PDF nie jest kopiowany, a rozpoznany tekst z OCR nie jest zapisywany.</li>
+        <li>Zapis nie jest nigdzie wysyłany, nie trafia do nas ani do osób trzecich i nie opuszcza Twojego komputera.</li>
+        <li>Przechowywane są wpisy dla maksymalnie 8 ostatnio używanych dokumentów, do 12 MB na dokument. Większe zestawy adnotacji nie są zapisywane, a aplikacja pokazuje wtedy komunikat.</li>
+        <li>Przy ponownym otwarciu tego samego pliku aplikacja pyta, czy przywrócić zapisane adnotacje. Odmowa nie usuwa zapisu.</li>
+        <li>Wpis nie znika sam po wyeksportowaniu pliku. Usuwa go dopiero wypadnięcie z listy ośmiu dokumentów albo wyczyszczenie danych aplikacji: w wersji ze Sklepu przez Ustawienia Windows → Aplikacje → DocuLabPro → Opcje zaawansowane → Reset, a w wersji instalowanej lokalnie przez usunięcie folderu <code>%APPDATA%\doculabpro</code>.</li>
+      </ul>
 
       <h3>Dane dzieci</h3>
       <p>Aplikacja nie zbiera danych od nikogo, w tym od dzieci, i nie zawiera treści przeznaczonych dla dzieci.</p>
 
       <h3>Zmiany polityki</h3>
-      <p>Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
+      <p>Polityka jest aktualizowana razem ze zmianami w aplikacji. Wersja 1.1 (12 grudnia 2026) dodaje sekcję o autozapisie adnotacji, który pojawił się w wersji 1.1.0. Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
 
       <h3>Kontakt</h3>
       <p>Pytania dotyczące prywatności: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
@@ -150,12 +158,12 @@
     <section class="card" id="en" lang="en">
       <h2>Privacy Policy</h2>
       <div class="meta">
-        <span>Version 1.0</span>
-        <span>11 December 2026</span>
-        <span>DocuLabPro 1.0.0 (Microsoft Store, MSIX/APPX package)</span>
+        <span>Version 1.1</span>
+        <span>12 December 2026</span>
+        <span>DocuLabPro 1.1.0 (Microsoft Store, MSIX/APPX package)</span>
       </div>
 
-      <p class="lede">DocuLabPro collects no data. PDF files are processed only on your computer. The app has no internet connection, no user accounts, no ads and no analytics.</p>
+      <p class="lede">DocuLabPro neither collects nor transmits any data. PDF files are processed only on your computer. The app has no internet connection, no user accounts, no ads and no analytics. To avoid losing unsaved work, the app stores document annotations locally — see the dedicated section below.</p>
 
       <h3>What is processed</h3>
       <ul>
@@ -176,14 +184,22 @@
       <h3>Network connections</h3>
       <p>The app makes no outbound connections. To render its interface it starts a local HTTP server bound to <code>127.0.0.1</code> only (loopback, same computer). The server is not reachable from the network and runs only while the app is open.</p>
 
-      <h3>Temporary files</h3>
-      <p>The app keeps no persistent temporary copies of your documents. When the app closes, processed pages and recognized text are gone from memory. Use Export PDF or Save As to keep your work.</p>
+      <h3>Annotation autosave (local data)</h3>
+      <p>When you add annotations to a document, the app stores them in a local database on your computer, tied to the app's local address (<code>127.0.0.1</code>) and to its profile on that device. This storage exists only so that unsaved work survives closing the window.</p>
+      <ul>
+        <li>What is stored is the annotation layer: drawings, highlights, typed text, pasted images, page rotation, page order and added blank pages, plus the number of the last viewed page.</li>
+        <li>To recognise the same file again, the app stores the file name, its size, the save time and a SHA-256 hash of the first 256 KB of the file. The PDF itself is not copied, and OCR text is not stored.</li>
+        <li>The store is never transmitted, reaches neither us nor third parties, and does not leave your computer.</li>
+        <li>Entries are kept for at most 8 recently used documents, up to 12 MB per document. Larger annotation sets are not saved and the app shows a message.</li>
+        <li>When you open the same file again, the app asks whether to restore the saved annotations. Declining does not delete the entry.</li>
+        <li>An entry is not removed when you export the file. It goes away only when it drops off the list of eight documents or when you clear the app's data: in the Store version via Windows Settings → Apps → DocuLabPro → Advanced options → Reset, and in the locally installed version by deleting the <code>%APPDATA%\doculabpro</code> folder.</li>
+      </ul>
 
       <h3>Children</h3>
       <p>The app collects no data from anyone, including children, and contains no child-directed content.</p>
 
       <h3>Changes</h3>
-      <p>If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
+      <p>This policy is updated together with changes to the app. Version 1.1 (12 December 2026) adds the annotation autosave section introduced in app version 1.1.0. If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
 
       <h3>Contact</h3>
       <p>Privacy questions: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
