@@ -108,9 +108,9 @@
     <section class="card" id="pl" lang="pl">
       <h2>Polityka prywatności</h2>
       <div class="meta">
-        <span>Wersja 1.1</span>
-        <span>12 grudnia 2026</span>
-        <span>DocuLabPro 1.1.0 (Microsoft Store, MSIX/APPX)</span>
+        <span>Wersja 1.2.1</span>
+        <span>13 grudnia 2026</span>
+        <span>DocuLabPro 1.2.1 (Microsoft Store, MSIX/APPX)</span>
       </div>
 
       <p class="lede">DocuLabPro nie zbiera i nie wysyła żadnych danych. Pliki PDF są przetwarzane wyłącznie na Twoim komputerze. Aplikacja nie łączy się z internetem, nie ma kont użytkowników, reklam ani statystyk. Aby nie zgubić niezapisanej pracy, aplikacja zapisuje lokalnie adnotacje do dokumentu — sposobowi działania tego zapisu poświęcona jest osobna sekcja.</p>
@@ -132,24 +132,27 @@
       </ul>
 
       <h3>Połączenia sieciowe</h3>
-      <p>Aplikacja nie nawiązuje połączeń wychodzących. Do wyświetlania interfejsu uruchamia lokalny serwer HTTP wyłącznie na adresie <code>127.0.0.1</code> (pętla lokalna, ten sam komputer). Serwer nie jest dostępny z sieci i działa tylko podczas pracy aplikacji.</p>
+      <p>Aplikacja nie nawiązuje połączeń wychodzących. Do wyświetlania interfejsu uruchamia lokalny serwer HTTP wyłącznie na adresie <code>127.0.0.1</code> (pętla lokalna, ten sam komputer). Serwer nie jest dostępny z sieci i działa tylko podczas pracy aplikacji. W trybie karty ten sam lokalny adres otwiera się w Twojej domyślnej przeglądarce; to nadal połączenie wyłącznie z Twoim komputerem.</p>
 
       <h3>Autozapis adnotacji (dane lokalne)</h3>
-      <p>Gdy naniesiesz na dokument adnotacje, aplikacja zapisuje je w lokalnej bazie danych na Twoim komputerze, powiązanej z lokalnym adresem aplikacji (<code>127.0.0.1</code>) i z jej profilem na tym urządzeniu. Ten zapis służy wyłącznie temu, żeby po zamknięciu okna wrócić do niezapisanej pracy.</p>
+      <p>Gdy naniesiesz na dokument adnotacje, aplikacja zapisuje je w lokalnej bazie danych IndexedDB na Twoim komputerze. Baza jest powiązana z adresem lokalnego serwera (<code>127.0.0.1</code> i port) oraz z profilem, w którym działa interfejs: w trybie aplikacji z profilem danych aplikacji, a w trybie karty z profilem Twojej przeglądarki. Ten zapis służy wyłącznie temu, żeby po zamknięciu okna wrócić do niezapisanej pracy.</p>
       <ul>
         <li>Zapisywana jest warstwa adnotacji: rysunki, zaznaczenia, wpisany tekst, wklejone obrazki, obrót stron, kolejność stron i dodane puste strony, a także numer ostatnio oglądanej strony.</li>
         <li>Do rozpoznania tego samego pliku zapisywane są: nazwa pliku, jego rozmiar, data zapisu i skrót (SHA-256) pierwszych 256 KB pliku. Sam plik PDF nie jest kopiowany, a rozpoznany tekst z OCR nie jest zapisywany.</li>
         <li>Zapis nie jest nigdzie wysyłany, nie trafia do nas ani do osób trzecich i nie opuszcza Twojego komputera.</li>
         <li>Przechowywane są wpisy dla maksymalnie 8 ostatnio używanych dokumentów, do 12 MB na dokument. Większe zestawy adnotacji nie są zapisywane, a aplikacja pokazuje wtedy komunikat.</li>
         <li>Przy ponownym otwarciu tego samego pliku aplikacja pyta, czy przywrócić zapisane adnotacje. Odmowa nie usuwa zapisu.</li>
-        <li>Wpis nie znika sam po wyeksportowaniu pliku. Usuwa go dopiero wypadnięcie z listy ośmiu dokumentów albo wyczyszczenie danych aplikacji: w wersji ze Sklepu przez Ustawienia Windows → Aplikacje → DocuLabPro → Opcje zaawansowane → Reset, a w wersji instalowanej lokalnie przez usunięcie folderu <code>%APPDATA%\doculabpro</code>.</li>
+        <li>Wpis nie znika sam po wyeksportowaniu pliku. Usuwa go wypadnięcie z listy ośmiu dokumentów albo wyczyszczenie danych: w trybie aplikacji Reset w Ustawieniach Windows (wersja ze Sklepu) lub usunięcie folderu danych aplikacji <code>%APPDATA%\doculabpro</code> (wersja lokalna), a w trybie karty wyczyszczenie danych witryny <code>127.0.0.1</code> na porcie podanym w komunikacie (np. 47321) w ustawieniach przeglądarki. Reset lub odinstalowanie DocuLabPro nie usuwa zapisu zrobionego w karcie w Twojej przeglądarce.</li>
+        <li>Autozapis w oknie aplikacji i autozapis w karcie to dwa osobne magazyny. Ten sam plik otwarty w obu trybach może mieć różne adnotacje, a zapis z jednego trybu nie pojawi się w drugim.</li>
       </ul>
+
+      <p>Poza bazą adnotacji aplikacja zapisuje w folderze danych aplikacji mały plik ustawień z wybranym trybem uruchomienia oraz pliki profilu Chromium, którego używa do wyświetlania interfejsu (między innymi pamięć podręczną, magazyn lokalny i dane IndexedDB). Profil nie zawiera Twoich plików PDF ani rozpoznanego tekstu, ale może zawierać zapisane adnotacje, dopóki nie wyczyścisz danych aplikacji. W trybie karty odpowiednikiem tego profilu jest profil Twojej przeglądarki. Po zamknięciu aplikacji przetworzone strony i rozpoznany tekst znikają z pamięci. Jeśli chcesz zachować efekt pracy, użyj opcji Eksportuj PDF lub Zapisz jako.</p>
 
       <h3>Dane dzieci</h3>
       <p>Aplikacja nie zbiera danych od nikogo, w tym od dzieci, i nie zawiera treści przeznaczonych dla dzieci.</p>
 
       <h3>Zmiany polityki</h3>
-      <p>Polityka jest aktualizowana razem ze zmianami w aplikacji. Wersja 1.1 (12 grudnia 2026) dodaje sekcję o autozapisie adnotacji, który pojawił się w wersji 1.1.0. Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
+      <p>Polityka jest aktualizowana razem ze zmianami w aplikacji. Wersja 1.2.1 (13 grudnia 2026) poprawia opis trybu karty: autozapis w karcie jest przechowywany przez przeglądarkę i nie znika po resecie aplikacji, a folder danych aplikacji zawiera także pliki profilu Chromium. Wersja 1.2 opisała tryb karty i zapamiętany wybór trybu pracy z wersji 1.2.0. Wersja 1.1 dodała sekcję o autozapisie adnotacji z wersji 1.1.0. Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
 
       <h3>Kontakt</h3>
       <p>Pytania dotyczące prywatności: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
@@ -158,9 +161,9 @@
     <section class="card" id="en" lang="en">
       <h2>Privacy Policy</h2>
       <div class="meta">
-        <span>Version 1.1</span>
-        <span>12 December 2026</span>
-        <span>DocuLabPro 1.1.0 (Microsoft Store, MSIX/APPX package)</span>
+        <span>Version 1.2.1</span>
+        <span>13 December 2026</span>
+        <span>DocuLabPro 1.2.1 (Microsoft Store, MSIX/APPX package)</span>
       </div>
 
       <p class="lede">DocuLabPro neither collects nor transmits any data. PDF files are processed only on your computer. The app has no internet connection, no user accounts, no ads and no analytics. To avoid losing unsaved work, the app stores document annotations locally — see the dedicated section below.</p>
@@ -182,24 +185,27 @@
       </ul>
 
       <h3>Network connections</h3>
-      <p>The app makes no outbound connections. To render its interface it starts a local HTTP server bound to <code>127.0.0.1</code> only (loopback, same computer). The server is not reachable from the network and runs only while the app is open.</p>
+      <p>The app makes no outbound connections. To render its interface it starts a local HTTP server bound to <code>127.0.0.1</code> only (loopback, same computer). The server is not reachable from the network and runs only while the app is open. In tab mode the same local address opens in your default browser; that is still a connection to your own computer only.</p>
 
       <h3>Annotation autosave (local data)</h3>
-      <p>When you add annotations to a document, the app stores them in a local database on your computer, tied to the app's local address (<code>127.0.0.1</code>) and to its profile on that device. This storage exists only so that unsaved work survives closing the window.</p>
+      <p>When you add annotations to a document, the app stores them in a local IndexedDB database on your computer. The database is tied to the local server address (<code>127.0.0.1</code> and port) and to the profile in which the interface runs: in app mode the app's data profile, in tab mode your browser's profile. This storage exists only so that unsaved work survives closing the window.</p>
       <ul>
         <li>What is stored is the annotation layer: drawings, highlights, typed text, pasted images, page rotation, page order and added blank pages, plus the number of the last viewed page.</li>
         <li>To recognise the same file again, the app stores the file name, its size, the save time and a SHA-256 hash of the first 256 KB of the file. The PDF itself is not copied, and OCR text is not stored.</li>
         <li>The store is never transmitted, reaches neither us nor third parties, and does not leave your computer.</li>
         <li>Entries are kept for at most 8 recently used documents, up to 12 MB per document. Larger annotation sets are not saved and the app shows a message.</li>
         <li>When you open the same file again, the app asks whether to restore the saved annotations. Declining does not delete the entry.</li>
-        <li>An entry is not removed when you export the file. It goes away only when it drops off the list of eight documents or when you clear the app's data: in the Store version via Windows Settings → Apps → DocuLabPro → Advanced options → Reset, and in the locally installed version by deleting the <code>%APPDATA%\doculabpro</code> folder.</li>
+        <li>An entry is not removed when you export the file. It goes away when it drops off the list of eight documents or when you clear the data: in app mode via Reset in Windows Settings (Store version) or by deleting the app data folder <code>%APPDATA%\doculabpro</code> (local version), and in tab mode by clearing the site data for <code>127.0.0.1</code> on the port shown in the message (e.g. 47321) in your browser settings. Resetting or uninstalling DocuLabPro does not remove an entry saved by the tab in your browser.</li>
+        <li>Autosave in the app window and autosave in the tab are two separate stores. The same file opened in both modes may have different annotations, and a save from one mode does not appear in the other.</li>
       </ul>
+
+      <p>Apart from the annotation database, the app saves in its data folder a small settings file with the chosen launch mode and the files of the Chromium profile it uses to render the interface (including cache, local storage and IndexedDB). The profile contains no PDF files or recognized text, but it may contain saved annotations until you clear the app's data. In tab mode the equivalent of that profile is your browser's profile. When the app closes, processed pages and recognized text are gone from memory. Use Export PDF or Save As to keep your work.</p>
 
       <h3>Children</h3>
       <p>The app collects no data from anyone, including children, and contains no child-directed content.</p>
 
       <h3>Changes</h3>
-      <p>This policy is updated together with changes to the app. Version 1.1 (12 December 2026) adds the annotation autosave section introduced in app version 1.1.0. If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
+      <p>This policy is updated together with changes to the app. Version 1.2.1 (13 December 2026) clarifies tab mode: autosave in the tab is kept by the browser and is not removed by resetting the app, and the app data folder also contains Chromium profile files. Version 1.2 described the browser-tab mode and the locally remembered launch mode introduced in app version 1.2.0. Version 1.1 added the annotation autosave section introduced in app version 1.1.0. If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
 
       <h3>Contact</h3>
       <p>Privacy questions: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
