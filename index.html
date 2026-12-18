@@ -109,7 +109,7 @@
       <h2>Polityka prywatności</h2>
       <div class="meta">
         <span>Wersja 1.3.0</span>
-        <span>13 grudnia 2026</span>
+        <span>Zaktualizowana 18 grudnia 2026</span>
         <span>DocuLabPro 1.3.0 (Microsoft Store, MSIX/APPX)</span>
       </div>
 
@@ -132,7 +132,7 @@
       </ul>
 
       <h3>Połączenia sieciowe</h3>
-      <p>Aplikacja nie nawiązuje połączeń wychodzących. Do wyświetlania interfejsu uruchamia lokalny serwer HTTP wyłącznie na adresie <code>127.0.0.1</code> (pętla lokalna, ten sam komputer). Serwer nie jest dostępny z sieci i działa tylko podczas pracy aplikacji. Interfejs przekazuje przez ten sam lokalny adres wybór języka do powłoki aplikacji; dane nie opuszczają komputera. W trybie karty ten sam lokalny adres otwiera się w Twojej domyślnej przeglądarce; to nadal połączenie wyłącznie z Twoim komputerem.</p>
+      <p>Aplikacja nie nawiązuje połączeń wychodzących. Do wyświetlania interfejsu uruchamia lokalny serwer HTTP wyłącznie na adresie <code>127.0.0.1</code> (pętla lokalna, ten sam komputer). Serwer nie jest dostępny z sieci i działa tylko podczas pracy aplikacji. Interfejs przekazuje przez ten sam lokalny adres wybór języka i rozmiar gumki do powłoki aplikacji; dane nie opuszczają komputera. W trybie karty ten sam lokalny adres otwiera się w Twojej domyślnej przeglądarce; to nadal połączenie wyłącznie z Twoim komputerem.</p>
 
       <h3>Autozapis adnotacji (dane lokalne)</h3>
       <p>Gdy naniesiesz na dokument adnotacje, aplikacja zapisuje je w lokalnej bazie danych IndexedDB na Twoim komputerze. Baza jest powiązana z adresem lokalnego serwera (<code>127.0.0.1</code> i port) oraz z profilem, w którym działa interfejs: w trybie aplikacji z profilem danych aplikacji, a w trybie karty z profilem Twojej przeglądarki. Ten zapis służy wyłącznie temu, żeby po zamknięciu okna wrócić do niezapisanej pracy.</p>
@@ -146,13 +146,13 @@
         <li>Autozapis w oknie aplikacji i autozapis w karcie to dwa osobne magazyny. Ten sam plik otwarty w obu trybach może mieć różne adnotacje, a zapis z jednego trybu nie pojawi się w drugim.</li>
       </ul>
 
-      <p>Poza bazą adnotacji aplikacja zapisuje w folderze danych aplikacji mały plik ustawień z wybranym trybem uruchomienia i językiem menu aplikacji. Język interfejsu zapisuje się także w magazynie lokalnym strony: w trybie aplikacji należy do profilu Chromium aplikacji, a w trybie karty do profilu Twojej przeglądarki. Przy pierwszym uruchomieniu aplikacja dobiera język do języka systemu (angielski dla systemu angielskiego, polski w pozostałych przypadkach); potem można go zmienić przyciskami PL/EN. Aplikacja przechowuje też pliki profilu Chromium używanego do wyświetlania interfejsu (między innymi pamięć podręczną, magazyn lokalny i dane IndexedDB). Profil nie zawiera Twoich plików PDF ani rozpoznanego tekstu, ale może zawierać zapisane adnotacje, dopóki nie wyczyścisz danych aplikacji. Po zamknięciu aplikacji przetworzone strony i rozpoznany tekst znikają z pamięci. Jeśli chcesz zachować efekt pracy, użyj opcji Eksportuj PDF lub Zapisz jako.</p>
+      <p>Poza bazą adnotacji aplikacja zapisuje w folderze danych aplikacji mały plik ustawień z wybranym trybem uruchomienia i językiem menu aplikacji. W tym samym pliku ustawień zapisywany jest rozmiar gumki, a w magazynie lokalnym strony jego kopia, żeby gumka zachowała rozmiar po ponownym uruchomieniu. Rozmiar gumki nie opuszcza komputera i nie trafia do autozapisu dokumentu. Język interfejsu zapisuje się także w magazynie lokalnym strony: w trybie aplikacji należy do profilu Chromium aplikacji, a w trybie karty do profilu Twojej przeglądarki. Przy pierwszym uruchomieniu aplikacja dobiera język do języka systemu (angielski dla systemu angielskiego, polski w pozostałych przypadkach); potem można go zmienić przyciskami PL/EN. Aplikacja przechowuje też pliki profilu Chromium używanego do wyświetlania interfejsu (między innymi pamięć podręczną, magazyn lokalny i dane IndexedDB). Profil nie zawiera Twoich plików PDF ani rozpoznanego tekstu, ale może zawierać zapisane adnotacje, dopóki nie wyczyścisz danych aplikacji. Po zamknięciu aplikacji przetworzone strony i rozpoznany tekst znikają z pamięci. Jeśli chcesz zachować efekt pracy, użyj opcji Eksportuj PDF lub Zapisz jako.</p>
 
       <h3>Dane dzieci</h3>
       <p>Aplikacja nie zbiera danych od nikogo, w tym od dzieci, i nie zawiera treści przeznaczonych dla dzieci.</p>
 
       <h3>Zmiany polityki</h3>
-      <p>Polityka jest aktualizowana razem ze zmianami w aplikacji. Wersja 1.3.0 (13 grudnia 2026) wyjaśnia, że język menu aplikacji jest zapisywany w pliku ustawień, a wybór języka interfejsu także w lokalnym magazynie strony. Opisuje też dobór języka przy pierwszym uruchomieniu. Wersja 1.2.1 poprawiła opis trybu karty: autozapis w karcie jest przechowywany przez przeglądarkę i nie znika po resecie aplikacji, a folder danych aplikacji zawiera także pliki profilu Chromium. Wersja 1.2 opisała tryb karty i zapamiętany wybór trybu pracy z wersji 1.2.0. Wersja 1.1 dodała sekcję o autozapisie adnotacji z wersji 1.1.0. Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
+      <p>Polityka jest aktualizowana razem ze zmianami w aplikacji. Aktualizacja z 18 grudnia 2026 dopisuje zapis rozmiaru gumki w pliku ustawień i magazynie lokalnym strony. Wersja 1.3.0 (13 grudnia 2026) wyjaśnia, że język menu aplikacji jest zapisywany w pliku ustawień, a wybór języka interfejsu także w lokalnym magazynie strony. Opisuje też dobór języka przy pierwszym uruchomieniu. Wersja 1.2.1 poprawiła opis trybu karty: autozapis w karcie jest przechowywany przez przeglądarkę i nie znika po resecie aplikacji, a folder danych aplikacji zawiera także pliki profilu Chromium. Wersja 1.2 opisała tryb karty i zapamiętany wybór trybu pracy z wersji 1.2.0. Wersja 1.1 dodała sekcję o autozapisie adnotacji z wersji 1.1.0. Jeśli w przyszłości pojawi się funkcja wymagająca połączenia z internetem, polityka zostanie zaktualizowana przed wydaniem takiej wersji, a zmiana będzie widoczna w opisie aktualizacji.</p>
 
       <h3>Kontakt</h3>
       <p>Pytania dotyczące prywatności: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
@@ -162,7 +162,7 @@
       <h2>Privacy Policy</h2>
       <div class="meta">
         <span>Version 1.3.0</span>
-        <span>13 December 2026</span>
+        <span>Updated 18 December 2026</span>
         <span>DocuLabPro 1.3.0 (Microsoft Store, MSIX/APPX package)</span>
       </div>
 
@@ -185,7 +185,7 @@
       </ul>
 
       <h3>Network connections</h3>
-      <p>The app makes no outbound connections. To render its interface it starts a local HTTP server bound to <code>127.0.0.1</code> only (loopback, same computer). The server is not reachable from the network and runs only while the app is open. The interface uses that same local address to pass the language choice to the app shell; no data leaves your computer. In tab mode the same local address opens in your default browser; that is still a connection to your own computer only.</p>
+      <p>The app makes no outbound connections. To render its interface it starts a local HTTP server bound to <code>127.0.0.1</code> only (loopback, same computer). The server is not reachable from the network and runs only while the app is open. The interface uses that same local address to pass the language choice and the eraser size to the app shell; no data leaves your computer. In tab mode the same local address opens in your default browser; that is still a connection to your own computer only.</p>
 
       <h3>Annotation autosave (local data)</h3>
       <p>When you add annotations to a document, the app stores them in a local IndexedDB database on your computer. The database is tied to the local server address (<code>127.0.0.1</code> and port) and to the profile in which the interface runs: in app mode the app's data profile, in tab mode your browser's profile. This storage exists only so that unsaved work survives closing the window.</p>
@@ -199,13 +199,13 @@
         <li>Autosave in the app window and autosave in the tab are two separate stores. The same file opened in both modes may have different annotations, and a save from one mode does not appear in the other.</li>
       </ul>
 
-      <p>Apart from the annotation database, the app saves in its data folder a small settings file with the chosen launch mode and the language used by the app menus. The interface language is also saved in the page's local storage: in app mode this belongs to the app's Chromium profile; in tab mode it belongs to your browser profile. On first launch, the app follows the system language (English for an English system, Polish otherwise); you can change it later with the PL/EN buttons. The app also stores the Chromium profile used to render the interface (including cache, local storage and IndexedDB). The profile contains no PDF files or recognized text, but it may contain saved annotations until you clear the app's data. When the app closes, processed pages and recognized text are gone from memory. Use Export PDF or Save As to keep your work.</p>
+      <p>Apart from the annotation database, the app saves in its data folder a small settings file with the chosen launch mode and the language used by the app menus. The same settings file stores the eraser size, with a copy in the page's local storage, so the eraser keeps its size after restarting. The eraser size never leaves the computer and is not part of the document autosave. The interface language is also saved in the page's local storage: in app mode this belongs to the app's Chromium profile; in tab mode it belongs to your browser profile. On first launch, the app follows the system language (English for an English system, Polish otherwise); you can change it later with the PL/EN buttons. The app also stores the Chromium profile used to render the interface (including cache, local storage and IndexedDB). The profile contains no PDF files or recognized text, but it may contain saved annotations until you clear the app's data. When the app closes, processed pages and recognized text are gone from memory. Use Export PDF or Save As to keep your work.</p>
 
       <h3>Children</h3>
       <p>The app collects no data from anyone, including children, and contains no child-directed content.</p>
 
       <h3>Changes</h3>
-      <p>This policy is updated together with changes to the app. Version 1.3.0 (13 December 2026) explains that the app menu language is stored in the settings file, while the interface language choice is also stored in the page's local storage, and describes first-launch language detection. Version 1.2.1 clarified tab mode: autosave in the tab is kept by the browser and is not removed by resetting the app, and the app data folder also contains Chromium profile files. Version 1.2 described the browser-tab mode and the locally remembered launch mode introduced in app version 1.2.0. Version 1.1 added the annotation autosave section introduced in app version 1.1.0. If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
+      <p>This policy is updated together with changes to the app. The 18 December 2026 update adds the eraser size stored in the settings file and the page's local storage. Version 1.3.0 (13 December 2026) explains that the app menu language is stored in the settings file, while the interface language choice is also stored in the page's local storage, and describes first-launch language detection. Version 1.2.1 clarified tab mode: autosave in the tab is kept by the browser and is not removed by resetting the app, and the app data folder also contains Chromium profile files. Version 1.2 described the browser-tab mode and the locally remembered launch mode introduced in app version 1.2.0. Version 1.1 added the annotation autosave section introduced in app version 1.1.0. If a future release adds any feature that needs internet access, this policy will be updated before that release ships, and the change will be noted in the update description.</p>
 
       <h3>Contact</h3>
       <p>Privacy questions: <a href="mailto:Soobmeray@gmail.com">Soobmeray@gmail.com</a>.</p>
